@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Large data files (hosted on GitHub Releases)
+docs/data/swebok_data.csv
+docs/data/courses_data_v2.json
+
+# Project files not needed for website
+scripts/
+paper/
+plans/
+known_issues.md
+coverage_results_*.jsonl
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
