@@ -28,3 +28,4 @@ coverage_results_*.jsonl
 .vscode/
 *.swp
 *.swo
+*.sh
